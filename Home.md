@@ -1,1 +1,1 @@
-![Weblog Logo](images/logo.png)
+![Medium Logo](images/logo.png)
